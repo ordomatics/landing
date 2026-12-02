@@ -58,7 +58,12 @@ const monthly = 14600 + 40 * 8 * 5 * 730 / 168;
                 </div>
             ))}
         </div>
-        <p class="rule">{c.rule}</p>
+        <p class="examples">{c.examples}</p>
+        <div class="how">
+            <h3>{c.howTitle}</h3>
+            <p class="rule">{c.rule}</p>
+            <ul class="ticks">{c.how.map((h) => <li>{h}</li>)}</ul>
+        </div>
         <div class="grid points">
             {c.points.map((pt) => (
                 <div class="card plain">

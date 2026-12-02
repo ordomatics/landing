@@ -71,7 +71,7 @@ export const en = {
         costs: {
             eyebrow: "Developer, for a business like yours",
             title: "Pay for the hours you are open.",
-            lead: "60 FCFA an hour while your Odoo works, 20 FCFA an hour while it sleeps. Here is what a month looks like.",
+            lead: "60 FCFA an hour while your Odoo works, 20 FCFA an hour while it sleeps. Here is what a typical month looks like.",
             perMonth: " / month",
             profiles: [
                 { icon: "briefcase", name: "Office", hours: "8 h a day, Monday to Friday", price: "21,550 FCFA", day: "about 710 FCFA a day", note: "For 10 colleagues: about 2,150 each." },
@@ -80,7 +80,16 @@ export const en = {
                 { icon: "calendar", name: "Weekends only", hours: "8 h on Saturdays and Sundays", price: "17,400 FCFA", day: "about 570 FCFA a day", note: "About 7,650 FCFA if you let the balance run out and pay each time you open it." },
                 { icon: "clock", name: "Always on", hours: "Day and night, every day", price: "43,800 FCFA", day: "about 1,440 FCFA a day" },
             ],
-            rule: "The rule: 14,600 FCFA a month to keep your app, plus 40 FCFA for each hour it is open.",
+            examples: "These are examples, not quotes. Real days vary: a late evening, a holiday, a quiet week. You pay for the time your app is actually awake.",
+            howTitle: "How the price is counted",
+            rule: "A month ≈ 20 FCFA × 730 hours + 40 FCFA × the hours it is awake. That is 14,600 FCFA to keep your app, plus 40 FCFA for each hour open.",
+            how: [
+                "Awake: 60 FCFA an hour at the first pace, counted to the second, never rounded up to the hour.",
+                "Asleep: 20 FCFA an hour, which keeps your data, files, nightly backups and address ready.",
+                "730 hours is an average month (365 days × 24 hours ÷ 12).",
+                "The examples assume you put your app to sleep when you close, in one click, and wake it when you open. Left awake all the time, it costs the Always on price.",
+                "A busier pace adds 40 FCFA an hour per level, only while it runs at that level (at least an hour each time), and only if you allow it.",
+            ],
             points: [
                 { title: "Users are free", text: "Add your whole team: the price stays the same." },
                 { title: "Never more than 480 FCFA asleep", text: "Closed for days? If your balance runs out while it sleeps, it never owes more than 480 FCFA." },
@@ -93,7 +102,7 @@ export const en = {
                 days: "Days open a week",
                 month: "a month",
                 day: "a day on average",
-                note: "An estimate at the first pace (Car Rapide), keeping money on your balance.",
+                note: "An estimate at the first pace (Car Rapide), keeping money on your balance and putting your app to sleep outside these hours.",
                 button: "Start with a free hour",
                 href: "https://odoo.ordomatics.com/start",
             },

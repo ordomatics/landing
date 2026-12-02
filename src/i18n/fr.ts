@@ -73,7 +73,7 @@ export const fr: Content = {
         costs: {
             eyebrow: "Developer, pour une entreprise comme la vôtre",
             title: "Payez les heures où vous êtes ouvert.",
-            lead: "60 FCFA l’heure quand votre Odoo travaille, 20 FCFA l’heure quand il dort. Voici ce que coûte un mois.",
+            lead: "60 FCFA l’heure quand votre Odoo travaille, 20 FCFA l’heure quand il dort. Voici ce que coûte un mois type.",
             perMonth: " / mois",
             profiles: [
                 { icon: "briefcase", name: "Bureau", hours: "8 h par jour, du lundi au vendredi", price: "21 550 FCFA", day: "environ 710 FCFA par jour", note: "Pour 10 collègues : environ 2 150 chacun." },
@@ -82,7 +82,16 @@ export const fr: Content = {
                 { icon: "calendar", name: "Le week-end seulement", hours: "8 h le samedi et le dimanche", price: "17 400 FCFA", day: "environ 570 FCFA par jour", note: "Environ 7 650 FCFA si vous laissez le solde s’épuiser et payez à chaque ouverture." },
                 { icon: "clock", name: "Toujours allumé", hours: "Jour et nuit, tous les jours", price: "43 800 FCFA", day: "environ 1 440 FCFA par jour" },
             ],
-            rule: "La règle : 14 600 FCFA par mois pour garder votre application, plus 40 FCFA par heure d’ouverture.",
+            examples: "Ce sont des exemples, pas des devis. Les journées varient : une soirée qui se prolonge, un jour férié, une semaine calme. Vous payez le temps où votre application est réellement en marche.",
+            howTitle: "Comment le prix est calculé",
+            rule: "Un mois ≈ 20 FCFA × 730 heures + 40 FCFA × les heures en marche. Soit 14 600 FCFA pour garder votre application, plus 40 FCFA par heure d’ouverture.",
+            how: [
+                "En marche : 60 FCFA l’heure au premier rythme, comptés à la seconde, jamais arrondis à l’heure supérieure.",
+                "En veille : 20 FCFA l’heure, pour garder prêts vos données, fichiers, sauvegardes de chaque nuit et votre adresse.",
+                "730 heures, c’est un mois moyen (365 jours × 24 heures ÷ 12).",
+                "Les exemples supposent que vous mettez votre application en veille à la fermeture, en un clic, et la réveillez à l’ouverture. Laissée en marche en permanence, elle coûte le prix Toujours allumé.",
+                "Un rythme plus soutenu ajoute 40 FCFA l’heure par niveau, seulement pendant qu’elle tourne à ce niveau (au moins une heure à chaque fois), et seulement si vous l’autorisez.",
+            ],
             points: [
                 { title: "Utilisateurs gratuits", text: "Ajoutez toute votre équipe : le prix ne change pas." },
                 { title: "Jamais plus de 480 FCFA en veille", text: "Fermé plusieurs jours ? Si votre solde s’épuise pendant la veille, elle ne doit jamais plus de 480 FCFA." },
@@ -95,7 +104,7 @@ export const fr: Content = {
                 days: "Jours d’ouverture par semaine",
                 month: "par mois",
                 day: "par jour en moyenne",
-                note: "Estimation au premier rythme (Car Rapide), en gardant de l’argent sur votre solde.",
+                note: "Estimation au premier rythme (Car Rapide), en gardant de l’argent sur votre solde et en mettant votre application en veille en dehors de ces heures.",
                 button: "Commencer avec une heure offerte",
                 href: "https://odoo.ordomatics.com/start",
             },
