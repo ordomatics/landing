@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Closing from "../../components/Closing.astro";
+import Icon from "../../components/Icon.astro";
 import { content, langPaths, url, type Lang } from "../../i18n/site";
 
 export function getStaticPaths() {
@@ -9,6 +10,10 @@ export function getStaticPaths() {
 const { lang } = Astro.props as { lang: Lang };
 const s = content[lang].services;
 const to = (t: { href?: string; page?: string }) => t.href ?? url(lang, t.page as "contact");
+const c = s.costs;
+// The calculator's first figures, rendered so the page reads without its script.
+const number = (n: number) => new Intl.NumberFormat(lang === "fr" ? "fr-FR" : "en-US").format(n);
+const monthly = 14600 + 40 * 8 * 5 * 730 / 168;
 ---
 <Base lang={lang} page="services" title={s.title} description={s.description}>
     <section class="wrap page-head">
@@ -27,13 +32,65 @@ const to = (t: { href?: string; page?: string }) => t.href ?? url(lang, t.page a
                     </div>
                     <h2>{t.title}</h2>
                     <p class="t-text">{t.text}</p>
-                    <div class="price">{t.price}{t.unit && <small>{s.perMonth}</small>}</div>
+                    <div class="price">{t.price}{t.unit && <small>{t.unit}</small>}</div>
+                    {t.note && <p class="t-note">{t.note}</p>}
                     <ul class="ticks">{t.features.map((f) => <li>{f}</li>)}</ul>
                     <a class:list={["btn", t.dark ? "btn-white" : t.featured ? "btn-primary" : "btn-ghost"]} href={to(t)}>{t.button}</a>
                 </div>
             ))}
         </div>
         <p class="note">{s.payNote}</p>
+    </section>
+
+    <section class="wrap section costs" id="costs">
+        <div class="eyebrow">{c.eyebrow}</div>
+        <h2>{c.title}</h2>
+        <p class="section-lead">{c.lead}</p>
+        <div class="profiles">
+            {c.profiles.map((p) => (
+                <div class="card profile">
+                    <Icon name={p.icon} />
+                    <h3>{p.name}</h3>
+                    <p class="hours">{p.hours}</p>
+                    <div class="price"><span class="amount">{p.price}</span><small>{c.perMonth}</small></div>
+                    <p class="per-day">{p.day}</p>
+                    {p.note && <p class="p-note">{p.note}</p>}
+                </div>
+            ))}
+        </div>
+        <p class="examples">{c.examples}</p>
+        <div class="how">
+            <h3>{c.howTitle}</h3>
+            <p class="rule">{c.rule}</p>
+            <ul class="ticks">{c.how.map((h) => <li>{h}</li>)}</ul>
+        </div>
+        <div class="grid points">
+            {c.points.map((pt) => (
+                <div class="card plain">
+                    <h3>{pt.title}</h3>
+                    <p>{pt.text}</p>
+                </div>
+            ))}
+        </div>
+        <div class="calc" data-calc data-lang={lang}>
+            <h3>{c.calc.title}</h3>
+            <div class="calc-inputs">
+                <label>
+                    <span>{c.calc.hours} <output data-out="hours">8</output></span>
+                    <input type="range" min="1" max="24" step="1" value="8" data-in="hours" />
+                </label>
+                <label>
+                    <span>{c.calc.days} <output data-out="days">5</output></span>
+                    <input type="range" min="1" max="7" step="1" value="5" data-in="days" />
+                </label>
+            </div>
+            <div class="calc-result">
+                <div class="price"><span data-out="month">{number(Math.round(monthly / 50) * 50)}</span> FCFA <small>{c.calc.month}</small></div>
+                <p><span data-out="day">{number(Math.round(monthly / (730 / 24) / 10) * 10)}</span> FCFA {c.calc.day}</p>
+            </div>
+            <p class="note">{c.calc.note}</p>
+            <a class="btn btn-primary" href={c.calc.href}>{c.calc.button}</a>
+        </div>
     </section>
 
     <div class="band">
@@ -79,4 +136,7 @@ const to = (t: { href?: string; page?: string }) => t.href ?? url(lang, t.page a
     </section>
 
     <Closing lang={lang} title={s.ctaTitle} text={s.ctaText} />
+    <script>
+        import "../../components/Calc.client.ts";
+    </script>
 </Base>
