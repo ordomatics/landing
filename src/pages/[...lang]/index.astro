@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Closing from "../../components/Closing.astro";
 import Icon from "../../components/Icon.astro";
-import { content, langPaths, url, SAAS, DOCS, type Lang } from "../../i18n/site";
+import { content, langPaths, url, START, DOCS, type Lang } from "../../i18n/site";
 
 export function getStaticPaths() {
     return langPaths();
@@ -19,7 +19,7 @@ const to = (d: { href?: string; page?: string }) => d.href ?? url(lang, d.page a
             <h1>{h.h1}</h1>
             <p class="lead">{h.lead}</p>
             <div class="btn-row">
-                <a class="btn btn-primary" href={SAAS}>{h.start}</a>
+                <a class="btn btn-primary" href={START}>{h.start}</a>
                 <a class="btn btn-ghost" href={url(lang, "contact")}>{h.talk}</a>
             </div>
         </div>
@@ -64,7 +64,8 @@ const to = (d: { href?: string; page?: string }) => d.href ?? url(lang, d.page a
         <div class="grid">
             {h.addons.map((a) => (
                 <div class="card plain">
-                    <h3>{a.title}</h3>
+                    <span class="badge">{a.where}</span>
+                    <h3 class="addon-title">{a.title}</h3>
                     <p>{a.text}</p>
                 </div>
             ))}

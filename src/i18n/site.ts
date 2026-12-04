@@ -12,6 +12,7 @@ export const WHATSAPP = "https://wa.me/221773649575";
 export const SAAS = "https://saas.ordomatics.com";
 export const DOCS = "https://docs.ordomatics.com";
 export const PORTAL = "https://odoo.ordomatics.com";
+export const START = `${PORTAL}/start`;
 export const LEAD_ENDPOINT = `${PORTAL}/lead`;
 export const APPLY_ENDPOINT = `${PORTAL}/apply`;
 
