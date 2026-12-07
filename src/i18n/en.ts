@@ -57,7 +57,7 @@ export const en = {
         tiers: [
             { label: "Business", title: "Our shared Odoo", text: "Your company on our shared Odoo. Nothing to run: pay for what you use.", price: "0 FCFA", unit: " + usage credits",
               features: ["Smartacus Pro, a point of sale, WhatsApp, an AI assistant, calls and SMS included", "Prepaid usage credits, topped up by Wave or card", "1 user per company", "A shared database, isolated per company", "A shared app: updates reach you automatically", "No customization", "Moves up to Developer without migrating: nothing to re-import"],
-              button: "Open the portal", href: "https://odoo.ordomatics.com/my" },
+              button: "Create your company space", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "By the hour", title: "Your own Odoo app", text: "Your own Odoo app on our servers. Configure it, or build your own modules.", price: "60 FCFA", unit: " / hour", featured: true,
               note: "While it works. 20 FCFA an hour while it sleeps, and the first hour is free.",
               features: ["Unlimited users", "A dedicated database, yours alone", "Sleeps when you do not need it, wakes for the hours you choose", "Grows by itself when it is busy, up to the pace you allow", "AI assistants", "Your own GitHub repository for your modules, test environments and CI/CD"],
