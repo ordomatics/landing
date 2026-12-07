@@ -60,7 +60,7 @@ export const fr: Content = {
         tiers: [
             { label: "Business", title: "Notre Odoo partagé", text: "Votre entreprise sur notre Odoo partagé. Rien à gérer : payez ce que vous utilisez.", price: "0 FCFA", unit: " + crédits d’usage",
               features: ["Smartacus Pro, un point de vente, WhatsApp, un assistant IA, appels et SMS inclus", "Crédits d’usage prépayés, rechargés par Wave ou par carte", "1 utilisateur par entreprise", "Une base partagée, isolée par entreprise", "Une application partagée : les mises à jour vous parviennent automatiquement", "Pas de personnalisation", "Passe à Developer sans migration : rien à réimporter"],
-              button: "Nous parler", page: "contact" },
+              button: "Créer votre espace", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "À l’heure", title: "Votre propre application Odoo", text: "Votre propre application Odoo sur nos serveurs. Configurez-la, ou développez vos propres modules.", price: "60 FCFA", unit: " / heure", featured: true,
               note: "Quand elle travaille. 20 FCFA l’heure quand elle dort, et la première heure est offerte.",
               features: ["Utilisateurs illimités", "Une base de données dédiée, rien qu’à vous", "En veille quand vous n’en avez pas besoin, réveillée pour les heures que vous choisissez", "Grandit seule quand elle est chargée, jusqu’au rythme que vous autorisez", "Assistants IA", "Votre propre dépôt GitHub pour vos modules, des environnements de test et le CI/CD"],
