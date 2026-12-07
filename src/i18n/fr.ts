@@ -53,13 +53,13 @@ export const fr: Content = {
     },
     services: {
         title: "Services · Ordomatics",
-        description: "Notre Odoo partagé pour une petite entreprise, votre propre application Odoo à l’heure, ou notre orchestration sur vos propres serveurs.",
+        description: "Un espace entreprise prêt à l’emploi sur notre application de documents, votre propre application Odoo à l’heure, ou notre orchestration sur vos propres serveurs.",
         eyebrow: "Services",
         h1: "Choisissez comment utiliser Odoo. Ne payez que ce que vous utilisez.",
-        lead: "Notre Odoo partagé pour une petite entreprise, votre propre application Odoo à l’heure, ou notre orchestration sur vos propres serveurs. Pas de licence par utilisateur, pas d’engagement annuel.",
+        lead: "Un espace entreprise prêt à l’emploi sur notre application de documents, votre propre application Odoo à l’heure, ou notre orchestration sur vos propres serveurs. Pas de licence par utilisateur, pas d’engagement annuel.",
         tiers: [
-            { label: "Business", title: "Notre Odoo partagé", text: "Votre entreprise sur notre Odoo partagé. Rien à gérer : payez ce que vous utilisez.", price: "0 FCFA", unit: " + crédits d’usage",
-              features: ["Smartacus Pro, un point de vente, WhatsApp, un assistant IA, appels et SMS inclus", "Crédits d’usage prépayés, rechargés par Wave ou par carte", "1 utilisateur par entreprise", "Une base partagée, isolée par entreprise", "Une application partagée : les mises à jour vous parviennent automatiquement", "Pas de personnalisation", "Passe à Developer sans migration : rien à réimporter"],
+            { label: "Business", title: "Votre espace entreprise", text: "GED, notre application de documents, avec la base de données de votre entreprise. Rien à gérer : payez à l’heure.", price: "20 FCFA", unit: " / heure",
+              features: ["Documents, tableurs, présentations et scans, avec un copilote IA sur votre propre clé IA", "WhatsApp, appels et SMS", "Utilisateurs illimités ; vous en êtes l’administrateur", "Votre propre base : 60 Go inclus, puis 0,35 FCFA par Go supplémentaire et par heure", "Un solde prépayé, rechargé par Wave ou par carte : à zéro l’espace se met en pause, et se réveille quand vous rechargez", "Les mises à jour vous parviennent automatiquement", "La première heure est offerte"],
               button: "Créer votre espace", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "À l’heure", title: "Votre propre application Odoo", text: "Votre propre application Odoo sur nos serveurs. Configurez-la, ou développez vos propres modules.", price: "60 FCFA", unit: " / heure", featured: true,
               note: "Quand elle travaille. 20 FCFA l’heure quand elle dort, et la première heure est offerte.",
@@ -112,7 +112,7 @@ export const fr: Content = {
         },
         stepsTitle: "Comment se déroule un projet.",
         steps: [
-            { title: "Dites-nous ce qu’il vous faut", text: "Un court échange pour choisir entre notre Odoo partagé, votre propre application, ou vos propres serveurs." },
+            { title: "Dites-nous ce qu’il vous faut", text: "Un court échange pour choisir entre un espace entreprise, votre propre application, ou vos propres serveurs." },
             { title: "Nous le mettons en place", text: "Votre projet, son dépôt, ses serveurs et son adresse, prêts en quelques minutes sur notre cloud." },
             { title: "Vous livrez, nous exploitons", text: "Testez sur une copie de vos vraies données, publiez en production, et laissez-nous les mises à jour et les sauvegardes." },
         ],
