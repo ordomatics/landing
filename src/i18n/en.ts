@@ -50,13 +50,13 @@ export const en = {
     },
     services: {
         title: "Services · Ordomatics",
-        description: "Our shared Odoo for a small company, your own Odoo app by the hour, or our orchestration on your own servers.",
+        description: "A ready company space on our document app, your own Odoo app by the hour, or our orchestration on your own servers.",
         eyebrow: "Services",
         h1: "Choose how you run Odoo. Pay only for what you use.",
-        lead: "Our shared Odoo for a small company, your own Odoo app by the hour, or our orchestration on your own servers. No per-user licence and no annual commitment.",
+        lead: "A ready company space on our document app, your own Odoo app by the hour, or our orchestration on your own servers. No per-user licence and no annual commitment.",
         tiers: [
-            { label: "Business", title: "Our shared Odoo", text: "Your company on our shared Odoo. Nothing to run: pay for what you use.", price: "0 FCFA", unit: " + usage credits",
-              features: ["Smartacus Pro, a point of sale, WhatsApp, an AI assistant, calls and SMS included", "Prepaid usage credits, topped up by Wave or card", "1 user per company", "A shared database, isolated per company", "A shared app: updates reach you automatically", "No customization", "Moves up to Developer without migrating: nothing to re-import"],
+            { label: "Business", title: "Your company space", text: "GED, our document app, with your company's own database. Nothing to run: pay by the hour.", price: "20 FCFA", unit: " / hour",
+              features: ["Documents, spreadsheets, slides and scans, with an AI copilot on your own AI key", "WhatsApp, calls and SMS", "Unlimited users; you are its administrator", "Your own database: 60 GB included, then 0.35 FCFA per extra GB an hour", "A prepaid balance, topped up by Wave or card: at zero it pauses, and wakes when you top up", "Updates reach you automatically", "The first hour is free"],
               button: "Create your company space", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "By the hour", title: "Your own Odoo app", text: "Your own Odoo app on our servers. Configure it, or build your own modules.", price: "60 FCFA", unit: " / hour", featured: true,
               note: "While it works. 20 FCFA an hour while it sleeps, and the first hour is free.",
@@ -109,7 +109,7 @@ export const en = {
         },
         stepsTitle: "How a project goes.",
         steps: [
-            { title: "Tell us what you need", text: "A short call to choose between our shared Odoo, your own app, or your own servers." },
+            { title: "Tell us what you need", text: "A short call to choose between a company space, your own app, or your own servers." },
             { title: "We set it up", text: "Your project, its repository, its servers and its address, ready in minutes on our cloud." },
             { title: "You ship, we run", text: "Test on a copy of your real data, release to production, and let us handle upgrades and backups." },
         ],
