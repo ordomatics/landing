@@ -135,6 +135,7 @@ const en = {
     schoolsTitle: "For partner schools",
     schoolsLead: "We adapt the program to your calendar and your students. Tell us what fits and we will propose a plan.",
     schools: [
+        { title: "Price", text: "95,000 FCFA a month per school, or 950,000 a year. You set what students pay. Hosting their apps is billed separately, to the student or the school." },
         { title: "Formats", text: "A full module across a semester, an intensive bootcamp, or workshops on chosen parts, on site or online." },
         { title: "Real tools, ready to use", text: "Learners work on live software from the first lesson, so the school has nothing to install or host." },
         { title: "Taught with you", text: "Our team can teach the sessions, or prepare your trainers and support them during the course." },
@@ -280,6 +281,7 @@ const fr: typeof en = {
     schoolsTitle: "Pour les écoles partenaires",
     schoolsLead: "Nous adaptons le programme à votre calendrier et à vos étudiants. Dites-nous ce qui vous convient et nous vous proposerons un plan.",
     schools: [
+        { title: "Tarif", text: "95 000 FCFA par mois et par école, ou 950 000 par an. Vous fixez ce que paient les étudiants. L'hébergement de leurs applications est facturé à part, à l'étudiant ou à l'école." },
         { title: "Formats", text: "Un module complet sur un semestre, un bootcamp intensif, ou des ateliers sur certaines parties, sur place ou en ligne." },
         { title: "De vrais outils, prêts à l'emploi", text: "Les apprenants travaillent sur des logiciels en service dès la première leçon : l'école n'a rien à installer ni à héberger." },
         { title: "Enseigné avec vous", text: "Notre équipe peut animer les séances, ou préparer vos formateurs et les accompagner pendant la formation." },
