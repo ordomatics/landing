@@ -47,6 +47,9 @@ export const en = {
         jobsTitle: "Work with us",
         jobsText: "We are always glad to hear from people who build with Odoo.",
         jobsLink: "Jobs →",
+        courseTitle: "Learn it with us",
+        courseText: "AI applied to Odoo ERP: a four-part training program for schools and teams, from AI on everyday documents to building and releasing Odoo modules.",
+        courseLink: "See the program →",
     },
     services: {
         title: "Services · Ordomatics",

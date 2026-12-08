@@ -49,6 +49,9 @@ export const fr: Content = {
         jobsTitle: "Travailler avec nous",
         jobsText: "Nous aimons recevoir les candidatures de celles et ceux qui construisent avec Odoo.",
         jobsLink: "Emploi →",
+        courseTitle: "Apprenez avec nous",
+        courseText: "L'IA appliquée à l'ERP Odoo : un programme de formation en quatre parties pour les écoles et les équipes, de l'IA sur les documents du quotidien à la création et la publication de modules Odoo.",
+        courseLink: "Voir le programme →",
     },
     services: {
         title: "Services · Ordomatics",
