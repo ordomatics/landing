@@ -2,7 +2,7 @@ import { en } from "./en";
 import { fr } from "./fr";
 
 export type Lang = "en" | "fr";
-export type Page = "home" | "services" | "about" | "jobs" | "contact";
+export type Page = "home" | "services" | "about" | "jobs" | "contact" | "course";
 
 export const content = { en, fr };
 export const EMAIL = "salam@ordomatics.com";
@@ -15,7 +15,7 @@ export const PORTAL = "https://odoo.ordomatics.com";
 export const LEAD_ENDPOINT = `${PORTAL}/lead`;
 export const APPLY_ENDPOINT = `${PORTAL}/apply`;
 
-const SLUG: Record<Page, string> = { home: "", services: "services/", about: "about/", jobs: "jobs/", contact: "contact/" };
+const SLUG: Record<Page, string> = { home: "", services: "services/", about: "about/", jobs: "jobs/", contact: "contact/", course: "course/" };
 
 export function url(lang: Lang, page: Page, hash = ""): string {
     return `${lang === "fr" ? "/fr" : ""}/${SLUG[page]}${hash}`;

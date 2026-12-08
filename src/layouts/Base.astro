@@ -37,7 +37,7 @@ const site = "https://ordomatics.com";
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
-    <header class="wrap site-header">
+    <header class="wrap site-header no-print">
         <a class="brand" href={url(lang, "home")}><img class="brand-mark" src="/logo.svg" alt="" width="30" height="30" />Ordomatics</a>
         <nav class="nav" aria-label="Main">
             {links.map((l) => (
@@ -54,9 +54,10 @@ const site = "https://ordomatics.com";
         <slot />
     </main>
 
-    <footer class="wrap site-footer">
+    <footer class="wrap site-footer no-print">
         <span>{c.footer.rights}</span>
         <nav aria-label="Footer">
+            <a href={url(lang, "course")}>{c.footer.course}</a>
             <a href={DOCS}>{c.footer.docs}</a>
             <a href={SAAS}>{c.footer.platform}</a>
             <a href={url(lang, "contact")}>{c.footer.contact}</a>
