@@ -96,6 +96,11 @@ const to = (d: { href?: string; page?: string }) => d.href ?? url(lang, d.page a
             <p>{h.jobsText}</p>
             <a href={url(lang, "jobs")}>{h.jobsLink}</a>
         </div>
+        <div>
+            <h3>{h.courseTitle}</h3>
+            <p>{h.courseText}</p>
+            <a href={url(lang, "course")}>{h.courseLink}</a>
+        </div>
     </section>
 
     <Closing lang={lang} />

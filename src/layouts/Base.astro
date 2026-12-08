@@ -12,10 +12,9 @@ const { lang, page, title, description } = Astro.props;
 const c = content[lang];
 const other: Lang = lang === "en" ? "fr" : "en";
 const links: { key: keyof typeof c.nav; page?: Page; hash?: string; href?: string }[] = [
-    { key: "services", page: "services" },
-    { key: "platform", page: "home", hash: "#platform" },
-    { key: "addons", page: "home", hash: "#addons" },
     { key: "about", page: "about" },
+    { key: "services", page: "services" },
+    { key: "learning", page: "course" },
     { key: "jobs", page: "jobs" },
     { key: "contact", page: "contact" },
 ];
@@ -37,7 +36,7 @@ const site = "https://ordomatics.com";
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
-    <header class="wrap site-header">
+    <header class="wrap site-header no-print">
         <a class="brand" href={url(lang, "home")}><img class="brand-mark" src="/logo.svg" alt="" width="30" height="30" />Ordomatics</a>
         <nav class="nav" aria-label="Main">
             {links.map((l) => (
@@ -54,7 +53,7 @@ const site = "https://ordomatics.com";
         <slot />
     </main>
 
-    <footer class="wrap site-footer">
+    <footer class="wrap site-footer no-print">
         <span>{c.footer.rights}</span>
         <nav aria-label="Footer">
             <a href={DOCS}>{c.footer.docs}</a>
