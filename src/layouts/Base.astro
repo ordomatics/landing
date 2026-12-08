@@ -38,16 +38,28 @@ const site = "https://ordomatics.com";
 <body>
     <header class="wrap site-header no-print">
         <a class="brand" href={url(lang, "home")}><img class="brand-mark" src="/logo.svg" alt="" width="30" height="30" />Ordomatics</a>
-        <nav class="nav" aria-label="Main">
+        <nav class="nav" id="site-nav" aria-label="Main">
             {links.map((l) => (
                 <a href={url(lang, l.page!, l.hash)} aria-current={l.page === page && !l.hash ? "page" : undefined}>{c.nav[l.key]}</a>
             ))}
+            <a class="btn btn-sm btn-primary nav-cta" href={url(lang, "contact")}>{c.nav.cta}</a>
         </nav>
         <div class="header-actions">
             <a class="lang" href={url(other, page)} hreflang={other} lang={other} title={content[other].other.name}>{lang === "en" ? <><strong style="color:var(--ink)">EN</strong> · FR</> : <>EN · <strong style="color:var(--ink)">FR</strong></>}</a>
-            <a class="btn btn-sm btn-primary" href={url(lang, "contact")}>{c.nav.cta}</a>
+            <a class="btn btn-sm btn-primary header-cta" href={url(lang, "contact")}>{c.nav.cta}</a>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label={c.nav.menu}>
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+            </button>
         </div>
     </header>
+    <script>
+        const header = document.querySelector<HTMLElement>(".site-header")!;
+        const toggle = header.querySelector<HTMLButtonElement>(".menu-toggle")!;
+        toggle.addEventListener("click", () => {
+            const open = header.classList.toggle("open");
+            toggle.setAttribute("aria-expanded", String(open));
+        });
+    </script>
 
     <main>
         <slot />

@@ -246,3 +246,15 @@ textarea.field { resize: vertical; }
     .part { border-color: #ccc; box-shadow: none; }
     .path a { border-color: #ccc; }
 }
+
+/* phone header: logo, language and a menu button on one row */
+.menu-toggle, .nav-cta { display: none; }
+@media (max-width: 860px) {
+    .site-header { padding-top: 16px; padding-bottom: 16px; }
+    .site-header .nav { display: none; order: 3; flex-basis: 100%; flex-direction: column; gap: 0; padding-top: 8px; font-size: 17px; }
+    .site-header.open .nav { display: flex; }
+    .site-header .nav a { padding: 12px 0; border-top: 1px solid var(--line); }
+    .site-header .nav .nav-cta { display: block; margin-top: 12px; border: 0; color: #fff; }
+    .header-cta { display: none; }
+    .menu-toggle { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; }
+}
