@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paparasse — Pitch Deck</title>
+<style>
+  :root { --bg:#050d1f; --text:#e8eeff; --muted:#7a8aab; --green:#25D366; --indigo:#6366f1; --card:#0b1a38; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',sans-serif; }
+  .slide { width:1280px; height:720px; margin:24px auto; padding:72px 88px; display:flex; flex-direction:column; justify-content:center; gap:28px;
+           background:radial-gradient(900px 500px at 90% 0%, rgba(99,102,241,.18), transparent), var(--bg); border:1px solid #14264d; border-radius:16px; position:relative; overflow:hidden; }
+  .num { position:absolute; right:40px; bottom:28px; color:var(--muted); font-size:16px; }
+  .tag { color:var(--green); font-size:18px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+  .by { color:var(--muted); font-size:20px; }
+  h1 { font-size:76px; line-height:1.05; letter-spacing:-.02em; }
+  h2 { font-size:50px; line-height:1.1; letter-spacing:-.01em; }
+  p.lead { font-size:30px; line-height:1.4; color:#c5d0ee; max-width:900px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .grid.two { grid-template-columns:repeat(2,1fr); }
+  .card { background:var(--card); border:1px solid #16305e; border-radius:14px; padding:28px; }
+  .card h3 { font-size:25px; margin-bottom:10px; }
+  .card p { font-size:20px; line-height:1.4; color:#b4c1e2; }
+  .big { font-size:58px; font-weight:800; color:var(--green); line-height:1; }
+  .accent { color:var(--green); }
+  a { color:var(--green); text-decoration:none; }
+  @media print {
+    @page { size:1280px 720px; margin:0; }
+    body { background:var(--bg); -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .slide { margin:0; border:0; border-radius:0; page-break-after:always; break-after:page; }
+  }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="tag">Investor Pitch</div>
+  <h1>Paparasse</h1>
+  <p class="lead">The AI editor that writes French<br>from <span class="accent">Wolof.</span></p>
+  <div class="by">A product by Ordomatics · <a href="https://paparasse.com">paparasse.com</a></div>
+</section>
+
+<section class="slide">
+  <div class="tag">The problem</div>
+  <h2>Senegalese think in Wolof. Paperwork demands French.</h2>
+  <div class="grid">
+    <div class="card"><h3>A language gap</h3><p>Letters, contracts, invoices and official reports must be in formal French. Most people speak and think in Wolof.</p></div>
+    <div class="card"><h3>No keyboard, no computer</h3><p>Without French-writing fluency or a computer, people pay informal scribes per document today.</p></div>
+    <div class="card"><h3>It's urgent</h3><p>A malformed document can stall an administrative process for weeks — at a bank, a court, an employer.</p></div>
+  </div>
+  <div class="num">2</div>
+</section>
+
+<section class="slide">
+  <div class="tag">The solution</div>
+  <h2>Speak Wolof. Get a properly formatted French document.</h2>
+  <div class="grid">
+    <div class="card"><h3>Copilot edits the document</h3><p>Not a chatbot — an AI agent that writes and edits the open document directly from a typed or spoken instruction.</p></div>
+    <div class="card"><h3>Dictate in Wolof or French</h3><p>Voice messages are transcribed and translated automatically; Copilot acts on them immediately.</p></div>
+    <div class="card"><h3>Import &amp; extract</h3><p>A PDF, scan or photo becomes editable text and tables — ready to correct and export.</p></div>
+  </div>
+  <div class="num">3</div>
+</section>
+
+<section class="slide">
+  <div class="tag">Market</div>
+  <h2>A francophone, mobile-money-first market, ignored by global AI.</h2>
+  <div class="grid">
+    <div class="card"><div class="big">10M+</div><p style="margin-top:14px">Wolof speakers across Senegal, Gambia and Mauritania — none served by Word, Google Docs or ChatGPT.</p></div>
+    <div class="card"><div class="big">90%+</div><p style="margin-top:14px">Mobile money penetration in Senegal via Wave — payment without a bank account or card.</p></div>
+    <div class="card"><div class="big">West Africa</div><p style="margin-top:14px">Francophone, mobile-money-first neighbors (Mali, Côte d'Ivoire, Guinea) share the same gap.</p></div>
+  </div>
+  <div class="num">4</div>
+</section>
+
+<section class="slide">
+  <div class="tag">Technology</div>
+  <h2>Built on proven models, tuned for Wolof and local paperwork.</h2>
+  <div class="grid two">
+    <div class="card"><h3>Anthropic Claude</h3><p>Powers Copilot's document-editing agent: a tool-calling layer that edits a live rich-text document in place.</p></div>
+    <div class="card"><h3>Soynade Research</h3><p>Wolof speech-to-text and translation models power dictation and voice messages to Copilot.</p></div>
+    <div class="card"><h3>Tuned OCR pipeline</h3><p>Scan and photo extraction built around Senegalese administrative document layouts.</p></div>
+    <div class="card"><h3>Declarative infrastructure</h3><p>Odoo-based web app on Kubernetes (Linode), Neon Postgres, GitOps with ArgoCD — every deployment version-controlled.</p></div>
+  </div>
+  <div class="num">5</div>
+</section>
+
+<section class="slide">
+  <div class="tag">Business model</div>
+  <h2>Usage-based, paid with mobile money.</h2>
+  <div class="grid">
+    <div class="card"><h3>Prepaid credits</h3><p>1 XOF = 1 credit, topped up via Wave — no bank account or card needed.</p></div>
+    <div class="card"><h3>Billed per action</h3><p>Copilot replies, Régénérer corrections, scan/photo extraction, voice transcription, Word export.</p></div>
+    <div class="card"><h3>Built-in affiliate loop</h3><p>Scribes, community organizers and students earn a commission on every top-up they refer.</p></div>
+  </div>
+  <div class="num">6</div>
+</section>
+
+<section class="slide">
+  <div class="tag">Traction &amp; roadmap</div>
+  <h2>Live, with real daily usage.</h2>
+  <div class="grid two">
+    <div class="card"><h3>Today</h3><p>Just launched: tens of active testers writing real documents daily — letters, invoices, hearing reports — on free welcome credits.</p></div>
+    <div class="card"><h3>Next</h3><p>Convert testers into paying Wave top-ups, and sign the first paid pilot with an institutional or corporate buyer.</p></div>
+  </div>
+  <div class="num">7</div>
+</section>
+
+<section class="slide">
+  <div class="tag">Paparasse</div>
+  <h1>Write French.<br>Speak <span class="accent">Wolof.</span></h1>
+  <p class="lead"><a href="https://paparasse.com">paparasse.com</a></p>
+  <div class="num">8</div>
+</section>
+
+</body>
+</html>
