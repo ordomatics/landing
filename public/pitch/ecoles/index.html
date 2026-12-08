@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>L’IA appliquée à l’ERP Odoo · Proposition aux écoles · Ordomatics</title>
+<meta name="description" content="Un programme de formation en quatre parties, proposé aux écoles et centres de formation.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #17122B;
+  --accent: #5537C8;
+  --muted: #55506B;
+  --paper: #FAF9FD;
+  --band: #F0EDFA;
+  --line: #DDD8F0;
+  --soft: #DDD8F0;
+}
+
+section {
+  padding: 128px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+section.band { background: var(--band); }
+section.dark { background: var(--ink); color: #FAF9FD; }
+section.accent { background: var(--accent); color: #FAF9FD; }
+
+.eyebrow { font-size: 26px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 24px; }
+section.dark .eyebrow, section.accent .eyebrow { color: #C9BEF5; }
+
+h1 { font-size: 104px; line-height: 1.04; font-weight: 800; letter-spacing: -0.03em; margin: 0; }
+h2 { font-size: 64px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin: 0; max-width: 1500px; }
+h3 { font-size: 36px; line-height: 1.2; font-weight: 700; margin: 0 0 14px; }
+
+.lead { font-size: 36px; line-height: 1.4; color: var(--muted); margin: 32px 0 0; max-width: 1400px; }
+section.dark .lead, section.accent .lead { color: #DDD8F0; }
+.body { font-size: 28px; line-height: 1.45; color: var(--muted); margin: 0; }
+section.dark .body { color: #DDD8F0; }
+.small { font-size: 24px; line-height: 1.4; color: var(--muted); margin: 0; }
+
+.spacer { flex: 1; }
+
+/* cover */
+.cover-mark { display: flex; align-items: center; gap: 20px; font-size: 34px; font-weight: 800; letter-spacing: -0.01em; }
+.cover-mark .dot { width: 44px; height: 44px; border-radius: 10px; background: #FAF9FD; }
+.cover-for { font-size: 30px; color: #DDD8F0; margin: 0; }
+
+/* cards */
+.cards { display: grid; gap: 28px; margin-top: 56px; }
+.cards.two { grid-template-columns: 1fr 1fr; }
+.cards.three { grid-template-columns: 1fr 1fr 1fr; }
+.cards.four { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.card { background: #FFFFFF; border: 2px solid var(--line); border-radius: 24px; padding: 40px; }
+section.band .card { background: #FFFFFF; }
+.card .num { width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: #FAF9FD; font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 28px; }
+.card .level { font-size: 24px; font-weight: 700; color: var(--accent); margin: 0 0 10px; }
+.card .body { font-size: 26px; }
+
+/* table */
+table { width: 100%; border-collapse: collapse; margin-top: 48px; font-size: 26px; }
+th { text-align: left; font-weight: 700; color: var(--accent); padding: 18px 24px; background: var(--band); border-bottom: 2px solid var(--line); }
+td { padding: 20px 24px; border-bottom: 2px solid var(--line); color: var(--muted); vertical-align: top; line-height: 1.35; }
+td.part { color: var(--ink); font-weight: 700; }
+
+/* list with ticks */
+.ticks { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 22px; }
+.ticks li { font-size: 30px; line-height: 1.35; color: var(--muted); padding-left: 52px; position: relative; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 10px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); }
+section.dark .ticks li { color: #DDD8F0; }
+
+/* two columns */
+.cols { display: flex; gap: 80px; margin-top: 56px; align-items: flex-start; }
+.cols > div { flex: 1; }
+
+/* steps */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 64px; }
+.step { border-top: 6px solid var(--accent); padding-top: 28px; }
+.step .n { font-size: 64px; font-weight: 800; color: var(--accent); margin: 0 0 12px; }
+
+/* big statement */
+.statement { font-size: 72px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; margin: 0; max-width: 1560px; }
+
+/* contact */
+.contact-row { display: flex; gap: 72px; margin-top: 64px; }
+.contact-row .label { font-size: 24px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C9BEF5; margin: 0 0 10px; }
+.contact-row .value { font-size: 36px; font-weight: 700; margin: 0; }
+
+/* motion */
+.rise { animation: rise 0.6s ease-out both; }
+.rise.d1 { animation-delay: 0.12s; }
+.rise.d2 { animation-delay: 0.24s; }
+.rise.d3 { animation-delay: 0.36s; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #2A2440; }
+p, h1, h2, h3 { margin-top: 0; }
+a { color: inherit; text-decoration: none; }
+.frame { width: min(1280px, 100% - 24px); aspect-ratio: 16 / 9; margin: 12px auto; overflow: hidden; border-radius: 12px; position: relative; }
+.frame > section { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; transform-origin: 0 0; transform: scale(var(--k, 0.5)); }
+.cover-mark .dot { display: block; }
+@page { size: 1920px 1080px; margin: 0; }
+@media print {
+  html, body { background: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; animation: none !important; }
+  .frame { width: 1920px; height: 1080px; margin: 0; border-radius: 0; break-after: page; }
+  .frame > section { transform: none; }
+}
+</style>
+</head>
+<body>
+<div class="frame">
+<section id="cover" class="dark">
+<div class="cover-mark"><span class="dot"></span><span>Ordomatics</span></div>
+<div class="spacer"></div>
+<p class="eyebrow">Proposition de partenariat</p>
+<h1 class="rise">L’IA appliquée<br>à l’ERP Odoo</h1>
+<p class="lead rise d1">Un programme de formation en quatre parties, de l’IA sur les documents du quotidien à la création de modules Odoo.</p>
+<div class="spacer"></div>
+<p class="cover-for">Pour les écoles et centres de formation</p>
+</section>
+</div>
+<div class="frame">
+<section id="constat">
+<p class="eyebrow">Le constat</p>
+<h2>Les entreprises passent aux logiciels de gestion avec IA. Leurs futurs employés y sont rarement formés.</h2>
+<div class="cols">
+<div class="rise">
+<h3>Ce que vivent les entreprises</h3>
+<p class="body">Documents, ventes, factures et clients passent dans un ERP comme Odoo, et l’IA s’y ajoute : rédaction, recherche, assistants WhatsApp.</p>
+</div>
+<div class="rise d1">
+<h3>Ce que voient les étudiants</h3>
+<p class="body">La bureautique classique, de la théorie, et peu d’occasions de manipuler un vrai système de gestion ou une IA reliée aux données d’une entreprise.</p>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="programme" class="band">
+<p class="eyebrow">Le programme</p>
+<h2>Un parcours en quatre parties, de l’utilisateur au professionnel</h2>
+<div class="cards four">
+<div class="card rise"><div class="num">1</div><p class="level">Débutant</p><h3>Travailler avec l’IA sur les documents</h3></div>
+<div class="card rise d1"><div class="num">2</div><p class="level">Intermédiaire</p><h3>L’Odoo d’une entreprise, avec l’IA connectée</h3></div>
+<div class="card rise d2"><div class="num">3</div><p class="level">Avancé</p><h3>Créer et publier des modules Odoo</h3></div>
+<div class="card rise d3"><div class="num">4</div><p class="level">Professionnel</p><h3>Mener des projets pour de vrais clients</h3></div>
+</div>
+<div class="spacer"></div>
+<p class="small">27 leçons pratiques · en français ou en anglais · chaque partie peut être enseignée seule</p>
+</section>
+</div>
+<div class="frame">
+<section id="parties">
+<p class="eyebrow">Ce que les apprenants savent faire à la fin</p>
+<h2>Un public et un résultat clair par partie</h2>
+<table style="font-size:24px;margin-top:40px">
+<tr><th>Partie</th><th>Pour qui</th><th>À la fin, ils savent</th></tr>
+<tr><td class="part">1 · L’IA sur les documents</td><td>Tous les étudiants, aucune installation</td><td>Rédiger, corriger, analyser un tableur et bâtir une présentation avec l’IA, et vérifier son travail</td></tr>
+<tr><td class="part">2 · L’Odoo d’une entreprise</td><td>Gestion, administration, futurs dirigeants</td><td>Configurer l’espace d’une entreprise, y connecter l’IA, et interroger ses données en langage courant</td></tr>
+<tr><td class="part">3 · Modules Odoo</td><td>Informatique, développeurs</td><td>Développer en local, tester, puis publier un module en production, avec l’IA intégrée</td></tr>
+<tr><td class="part">4 · Projets clients</td><td>Futurs consultants et chefs de projet</td><td>Cadrer un besoin client et suivre un projet de la première réunion à la maintenance</td></tr>
+</table>
+</section>
+</div>
+<div class="frame">
+<section id="pratique" class="dark">
+<p class="eyebrow">Une formation pratique</p>
+<p class="statement rise">Les étudiants travaillent sur de vrais logiciels en service, dès la première leçon.</p>
+<div class="cards three" style="margin-top:72px">
+<div class="card rise d1" style="background:#231C3D;border-color:#3A3160"><h3 style="color:#FAF9FD">Rien à installer</h3><p class="body">Un navigateur suffit pour les parties 1, 2 et 4. L’école n’héberge rien.</p></div>
+<div class="card rise d2" style="background:#231C3D;border-color:#3A3160"><h3 style="color:#FAF9FD">Les outils du métier</h3><p class="body">Odoo, Paparasse, Claude Desktop, WhatsApp ; GitHub et Docker pour la partie 3.</p></div>
+<div class="card rise d3" style="background:#231C3D;border-color:#3A3160"><h3 style="color:#FAF9FD">Issu de vrais projets</h3><p class="body">Les exemples viennent des applications que nous construisons et exploitons.</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="formats" class="band">
+<p class="eyebrow">Les formats</p>
+<h2>Le programme s’adapte à votre calendrier</h2>
+<div class="cards three">
+<div class="card rise"><h3>Un module semestriel</h3><p class="body">Intégré au cursus, sur une ou plusieurs parties, avec des séances régulières.</p></div>
+<div class="card rise d1"><h3>Un bootcamp intensif</h3><p class="body">Quelques jours consécutifs, idéal entre deux semestres ou pour une promotion ciblée.</p></div>
+<div class="card rise d2"><h3>Des ateliers</h3><p class="body">Une partie choisie, pour une classe, un club ou le personnel de l’école.</p></div>
+</div>
+<div class="spacer"></div>
+<p class="small">Sur place ou en ligne · en français ou en anglais</p>
+</section>
+</div>
+<div class="frame">
+<section id="ecole">
+<p class="eyebrow">Ce que l’école y gagne</p>
+<h2>Une offre de formation en phase avec les entreprises</h2>
+<div class="cols">
+<div>
+<ul class="ticks">
+<li class="rise">Une compétence recherchée, l’IA appliquée à la gestion, ajoutée à vos filières</li>
+<li class="rise d1">Un programme prêt à l’emploi : leçons, exercices et outils préparés</li>
+<li class="rise d2">Aucun investissement technique : ni serveur, ni licence à gérer</li>
+</ul>
+</div>
+<div>
+<ul class="ticks">
+<li class="rise d1">Des étudiants qui sortent avec des réalisations concrètes à montrer</li>
+<li class="rise d2">Un partenaire du métier, qui recrute aussi : formateurs, commerciaux, développeurs</li>
+<li class="rise d3">Un programme qui évolue avec les outils, mis à jour par ceux qui les construisent</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="animation" class="band">
+<p class="eyebrow">Qui enseigne</p>
+<h2>Nous animons les séances, ou nous préparons vos formateurs</h2>
+<div class="cards two">
+<div class="card rise"><h3>Animé par Ordomatics</h3><p class="body">Nos formateurs donnent les cours, sur place ou en ligne, et suivent les étudiants dans leurs exercices. Votre équipe pédagogique garde la main sur le calendrier et l’évaluation.</p></div>
+<div class="card rise d1"><h3>Animé par vos formateurs</h3><p class="body">Nous formons vos enseignants au programme et aux outils, leur fournissons les supports, et restons disponibles pendant toute la formation.</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="etapes">
+<p class="eyebrow">Le partenariat</p>
+<h2>Quatre étapes pour lancer le programme</h2>
+<div class="steps">
+<div class="step rise"><p class="n">1</p><h3>Échange</h3><p class="body">Vos filières, vos étudiants, votre calendrier.</p></div>
+<div class="step rise d1"><p class="n">2</p><h3>Proposition</h3><p class="body">Les parties retenues, le format, qui anime, et les conditions.</p></div>
+<div class="step rise d2"><p class="n">3</p><h3>Pilote</h3><p class="body">Un premier atelier ou une classe, pour valider ensemble.</p></div>
+<div class="step rise d3"><p class="n">4</p><h3>Déploiement</h3><p class="body">Le programme entre dans votre offre, et nous l’ajustons chaque année.</p></div>
+</div>
+</section>
+</div>
+<div class="frame">
+<section id="contact" class="accent">
+<p class="eyebrow">Prochaine étape</p>
+<p class="statement rise">Choisissons ensemble les parties qui conviennent à vos étudiants.</p>
+<div class="spacer"></div>
+<div class="contact-row rise d1">
+<div><p class="label">Le programme</p><p class="value"><a href="/fr/course/">ordomatics.com/fr/course</a></p></div>
+<div><p class="label">Courriel</p><p class="value"><a href="mailto:salam@ordomatics.com">salam@ordomatics.com</a></p></div>
+<div><p class="label">WhatsApp</p><p class="value"><a href="https://wa.me/221778577500">+221 77 857 75 00</a></p></div>
+</div>
+</section>
+</div>
+<script>
+const fit = () => document.querySelectorAll('.frame').forEach(f => f.style.setProperty('--k', f.clientWidth / 1920));
+addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>
