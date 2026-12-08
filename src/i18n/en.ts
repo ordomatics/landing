@@ -1,8 +1,8 @@
 export const en = {
     htmlLang: "en",
     other: { label: "FR", name: "Français" },
-    nav: { services: "Services", platform: "Platform", addons: "Add-ons", about: "About", jobs: "Jobs", contact: "Contact", cta: "Talk to us" },
-    footer: { course: "Course", docs: "Docs", platform: "Platform", contact: "Contact", privacy: "Privacy", terms: "Terms", rights: "© 2026 Ordomatics" },
+    nav: { services: "Services", learning: "Learning", about: "About", jobs: "Jobs", contact: "Contact", cta: "Talk to us" },
+    footer: { docs: "Docs", platform: "Platform", contact: "Contact", privacy: "Privacy", terms: "Terms", rights: "© 2026 Ordomatics" },
     cta: {
         title: "Tell us about your project.",
         text: "We answer within a working day, in French or English.",

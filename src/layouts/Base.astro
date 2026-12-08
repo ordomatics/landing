@@ -12,10 +12,9 @@ const { lang, page, title, description } = Astro.props;
 const c = content[lang];
 const other: Lang = lang === "en" ? "fr" : "en";
 const links: { key: keyof typeof c.nav; page?: Page; hash?: string; href?: string }[] = [
-    { key: "services", page: "services" },
-    { key: "platform", page: "home", hash: "#platform" },
-    { key: "addons", page: "home", hash: "#addons" },
     { key: "about", page: "about" },
+    { key: "services", page: "services" },
+    { key: "learning", page: "course" },
     { key: "jobs", page: "jobs" },
     { key: "contact", page: "contact" },
 ];
@@ -57,7 +56,6 @@ const site = "https://ordomatics.com";
     <footer class="wrap site-footer no-print">
         <span>{c.footer.rights}</span>
         <nav aria-label="Footer">
-            <a href={url(lang, "course")}>{c.footer.course}</a>
             <a href={DOCS}>{c.footer.docs}</a>
             <a href={SAAS}>{c.footer.platform}</a>
             <a href={url(lang, "contact")}>{c.footer.contact}</a>

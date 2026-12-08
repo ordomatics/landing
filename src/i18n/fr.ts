@@ -3,8 +3,8 @@ import type { Content } from "./en";
 export const fr: Content = {
     htmlLang: "fr",
     other: { label: "EN", name: "English" },
-    nav: { services: "Services", platform: "Plateforme", addons: "Options", about: "À propos", jobs: "Emploi", contact: "Contact", cta: "Nous parler" },
-    footer: { course: "Formation", docs: "Documentation", platform: "Plateforme", contact: "Contact", privacy: "Confidentialité", terms: "Conditions", rights: "© 2026 Ordomatics" },
+    nav: { services: "Services", learning: "Formation", about: "À propos", jobs: "Emploi", contact: "Contact", cta: "Nous parler" },
+    footer: { docs: "Documentation", platform: "Plateforme", contact: "Contact", privacy: "Confidentialité", terms: "Conditions", rights: "© 2026 Ordomatics" },
     cta: {
         title: "Parlez-nous de votre projet.",
         text: "Nous répondons sous un jour ouvré, en français ou en anglais.",
