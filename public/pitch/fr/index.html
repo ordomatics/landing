@@ -98,51 +98,74 @@ section.dark .ticks li { color: #DDD8F0; }
 .rise.d3 { animation-delay: 0.36s; }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
 
-* { box-sizing: border-box; }
-html, body { margin: 0; background: #2A2440; }
-p, h1, h2, h3 { margin-top: 0; }
-a { color: inherit; text-decoration: none; }
 .flow { display: flex; gap: 20px; margin-top: 72px; }
 .flow span { flex: 1; text-align: center; border: 2px solid #C9BEF5; border-radius: 16px; padding: 30px 12px; font-size: 32px; font-weight: 700; }
 .card .body { font-size: 28px; }
 .go { margin: 28px 0 0; font-size: 28px; font-weight: 700; color: var(--accent); }
+table.tight th, table.tight td { padding-top: 9px; padding-bottom: 9px; line-height: 1.25; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #2A2440; }
+p, h1, h2, h3 { margin-top: 0; }
+a { color: inherit; text-decoration: none; }
 .cover-mark .dot { display: block; }
 .frame { width: min(1280px, 100% - 24px); aspect-ratio: 16 / 9; margin: 12px auto; overflow: hidden; border-radius: 12px; position: relative; }
 .frame > section { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; transform-origin: 0 0; transform: scale(var(--k, 0.5)); }
 @page { size: 1920px 1080px; margin: 0; }
 @media print {
   html, body { background: none; }
-  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; animation: none !important; }
   .frame { width: 1920px; height: 1080px; margin: 0; border-radius: 0; break-after: page; }
   .frame > section { transform: none; }
 }
 </style>
 </head>
 <body>
-<div class="frame"><section class="dark">
+<div class="frame">
+<section id="cover" class="dark">
 <div class="cover-mark"><span class="dot"></span><span>Ordomatics</span></div><div class="spacer"></div><p class="eyebrow">Présentation de l’entreprise</p><h1>Nous construisons votre<br>application et l’exploitons.</h1><p class="lead">Sites web, API, automatisations et IA sur Odoo, de votre premier besoin au système en service et à son entretien.</p><div class="spacer"></div><p class="cover-for">Dakar · français et anglais · <a href="/pitch/">English</a></p>
-</section></div>
-<div class="frame"><section class="">
+</section>
+</div>
+<div class="frame">
+<section id="problem" class="">
 <p class="eyebrow">Le problème</p><h2>Une application, c’est souvent plusieurs prestataires, et personne ne répond de l’ensemble.</h2><div class="cards three"><div class="card"><h3>Un développeur</h3><p class="body">Écrit le code, puis passe au client suivant.</p></div><div class="card"><h3>Un hébergeur</h3><p class="body">Vend un serveur et vous laisse l’exploiter.</p></div><div class="card"><h3>Vous</h3><p class="body">Coordonnez les deux, payez les deux, et cherchez la panne entre eux.</p></div></div>
-</section></div>
-<div class="frame"><section class="accent">
+</section>
+</div>
+<div class="frame">
+<section id="answer" class="accent">
 <p class="eyebrow">Notre réponse</p><p class="statement">Une équipe, une plateforme, une facture.</p><div class="flow"><span>Comprendre</span><span>Concevoir</span><span>Réaliser</span><span>Mettre en ligne</span><span>Maintenir</span></div><p class="lead">Nous prenons toute la chaîne : ceux qui construisent votre application sont ceux qui l’exploitent.</p>
-</section></div>
-<div class="frame"><section class="">
+</section>
+</div>
+<div class="frame">
+<section id="build" class="">
 <p class="eyebrow">Ce que nous réalisons</p><h2>Des applications qui suivent la façon dont vous travaillez</h2><div class="cards two"><div class="card"><h3>Sites et applications métier</h3><p class="body">Un back-office Odoo : catalogue, commandes, facturation, clients, documents.</p></div><div class="card"><h3>API et intégrations</h3><p class="body">FastAPI sur Odoo : paiements, email, connexion, comptabilité, systèmes partenaires.</p></div><div class="card"><h3>WhatsApp</h3><p class="body">Vos clients demandent et commandent sur WhatsApp, tout arrive dans votre back-office.</p></div><div class="card"><h3>L’IA sur vos données</h3><p class="body">Assistants, copilote de documents, recherche dans vos fichiers et scans.</p></div></div>
-</section></div>
-<div class="frame"><section class="band">
+</section>
+</div>
+<div class="frame">
+<section id="platform" class="band">
 <p class="eyebrow">La plateforme</p><h2>Tout tourne sur Ordomatics, que nous avons construite et exploitons</h2><div class="cols"><div><ul class="ticks"><li>Environnements de test et de production</li><li>Mises en ligne directement depuis Git</li><li>Votre nom de domaine et HTTPS</li></ul></div><div><ul class="ticks"><li>Sauvegardes chaque nuit</li><li>Une application inutilisée peut dormir et coûter moins</li><li>Votre code et vos données restent les vôtres</li></ul></div></div>
-</section></div>
-<div class="frame"><section class="">
+</section>
+</div>
+<div class="frame">
+<section id="offers" class="">
 <p class="eyebrow">Travailler avec nous</p><h2>Prêt à l’emploi, à construire vous-même, ou réalisé par nous</h2><div class="cards three"><div class="card"><h3>Business</h3><p class="body">Un espace entreprise sur notre application documentaire : votre base de données, utilisateurs illimités, un copilote IA.</p></div><div class="card"><h3>Developer</h3><p class="body">Vos modules Odoo depuis votre dépôt Git, mis en ligne et exploités pour vous.</p></div><div class="card"><h3>Sur mesure</h3><p class="body">Sur votre propre cluster ou serveur de base de données, installé avec notre équipe.</p></div></div>
-</section></div>
-<div class="frame"><section class="band">
+</section>
+</div>
+<div class="frame">
+<section id="pricing" class="band">
+<p class="eyebrow">Prix de l’hébergement</p><h2>Payez les heures où vous êtes ouvert</h2><table class="tight" style="font-size:23px;margin-top:24px"><tr><th>Par mois</th><th>Ordomatics, toujours 4 workers, 60 Go</th><th>Odoo.sh, 1 worker, 60 Go</th><th>Odoo.sh, 2 workers, 60 Go</th><th>Odoo.sh, 4 workers, 60 Go</th></tr><tr><td class="part">Week-ends, 8 h par jour</td><td class="part">17 400 FCFA</td><td>37 800 FCFA</td><td>69 300 FCFA</td><td>132 200 FCFA</td></tr><tr><td class="part">Bureau, 8 h, du lundi au vendredi</td><td class="part">21 550 FCFA</td><td>37 800 FCFA</td><td>69 300 FCFA</td><td>132 200 FCFA</td></tr><tr><td class="part">Boutique, 10 h, du lundi au samedi</td><td class="part">25 050 FCFA</td><td>37 800 FCFA</td><td>69 300 FCFA</td><td>132 200 FCFA</td></tr><tr><td class="part">Restaurant, 12 h, tous les jours</td><td class="part">29 200 FCFA</td><td>37 800 FCFA</td><td>69 300 FCFA</td><td>132 200 FCFA</td></tr><tr><td class="part">Longues journées, de 6 h à minuit, 18 h/jour, tous les jours</td><td class="part">36 500 FCFA</td><td>37 800 FCFA</td><td>69 300 FCFA</td><td>132 200 FCFA</td></tr><tr><td class="part">Toujours allumée, jour et nuit</td><td class="part">43 800 FCFA</td><td>37 800 FCFA</td><td>69 300 FCFA</td><td>132 200 FCFA</td></tr></table><p class="lead" style="font-size:26px;margin-top:24px">Elle dort en dehors de vos horaires. 4 workers d’arrière-plan inclus pour l’IA, WhatsApp, les documents et l’OCR. Aucune licence par utilisateur.</p><p class="small" style="margin-top:14px">Ordomatics : offre Developer à son premier niveau, sur infrastructure partagée, Odoo Community. Odoo.sh : toujours allumé, facturé à l’année, prix en euros à 655,957 FCFA l’euro, licence Enterprise en plus ; offres partagées avec 60 Go ; odoo.sh/pricing, 8 décembre 2026. Le nombre de workers n’est pas une mesure de performance.</p>
+</section>
+</div>
+<div class="frame">
+<section id="live" class="band">
 <p class="eyebrow">En service aujourd’hui</p><h2>Voyez-le fonctionner</h2><div class="cards three"><div class="card"><h3>Paparasse</h3><p class="body">Notre bureautique publique avec IA : documents, tableurs, présentations et canevas.</p><p class="go"><a href="https://paparasse.com">paparasse.com</a></p></div><div class="card"><h3>Assistant WhatsApp</h3><p class="body">Envoyez-lui un message et voyez comment il répond.</p><p class="go"><a href="https://wa.me/221773649575">+221 77 364 95 75</a></p></div><div class="card"><h3>Formation</h3><p class="body">L’IA appliquée à l’ERP Odoo, un programme en quatre parties pour écoles et équipes.</p><p class="go"><a href="/fr/course/">ordomatics.com/fr/course</a></p></div></div>
-</section></div>
-<div class="frame"><section class="dark">
+</section>
+</div>
+<div class="frame">
+<section id="contact" class="dark">
 <p class="eyebrow">Prochaine étape</p><p class="statement">Dites-nous ce que vous voulez construire.</p><p class="lead">Nous répondons sous un jour ouvré.</p><div class="spacer"></div><div class="contact-row"><div><p class="label">Site web</p><p class="value"><a href="/fr/">ordomatics.com</a></p></div><div><p class="label">Courriel</p><p class="value"><a href="mailto:salam@ordomatics.com">salam@ordomatics.com</a></p></div><div><p class="label">WhatsApp</p><p class="value"><a href="https://wa.me/221778577500">+221 77 857 75 00</a></p></div></div>
-</section></div>
+</section>
+</div>
 <script>
 const fit = () => document.querySelectorAll('.frame').forEach(f => f.style.setProperty('--k', f.clientWidth / 1920));
 addEventListener('resize', fit); fit();
