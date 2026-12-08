@@ -117,13 +117,13 @@ export const en = {
             { title: "You ship, we run", text: "Test on a copy of your real data, release to production, and let us handle upgrades and backups." },
         ],
         compareTitle: "How we compare for teams that ship their own modules.",
-        compareHead: ["", "Ordomatics", "Odoo.sh", "Skysize (Managed)"],
+        compareHead: ["", "Ordomatics", "Odoo.sh"],
         compareRows: [
-            ["Python packages", "Yes", "requirements.txt", "pip"],
-            ["System packages in your image", "Yes", "No", "No (pip only)"],
-            ["Workers", "Included", "Through an account manager", "—"],
+            ["Python packages", "Yes", "requirements.txt"],
+            ["System packages in your image", "Yes", "No"],
+            ["Workers", "Included", "$57.60 per worker a month, billed yearly"],
         ],
-        compareNote: "Competitor details as read on 9 October 2026 from their public pricing and documentation.",
+        compareNote: "Odoo.sh details as read on 8 December 2026 from its public pricing page and documentation.",
         faqTitle: "Questions",
         faq: [
             { q: "Is this real Odoo?", a: "Yes, Odoo 18, with your own modules on top." },

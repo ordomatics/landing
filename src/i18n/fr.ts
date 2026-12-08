@@ -119,13 +119,13 @@ export const fr: Content = {
             { title: "Vous livrez, nous exploitons", text: "Testez sur une copie de vos vraies données, publiez en production, et laissez-nous les mises à jour et les sauvegardes." },
         ],
         compareTitle: "Notre comparaison pour les équipes qui livrent leurs propres modules.",
-        compareHead: ["", "Ordomatics", "Odoo.sh", "Skysize (Managed)"],
+        compareHead: ["", "Ordomatics", "Odoo.sh"],
         compareRows: [
-            ["Paquets Python", "Oui", "requirements.txt", "pip"],
-            ["Paquets système dans votre image", "Oui", "Non", "Non (pip uniquement)"],
-            ["Workers", "Inclus", "Via un responsable de compte", "—"],
+            ["Paquets Python", "Oui", "requirements.txt"],
+            ["Paquets système dans votre image", "Oui", "Non"],
+            ["Workers", "Inclus", "57,60 $ par worker et par mois, facturé à l’année"],
         ],
-        compareNote: "Informations sur les concurrents relevées le 9 octobre 2026 dans leurs tarifs et leur documentation publics.",
+        compareNote: "Informations sur Odoo.sh relevées le 8 décembre 2026 sur sa page de tarifs publique et sa documentation.",
         faqTitle: "Questions",
         faq: [
             { q: "Est-ce du vrai Odoo ?", a: "Oui, Odoo 18, avec vos propres modules par-dessus." },
