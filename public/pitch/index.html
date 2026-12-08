@@ -1,7 +1,151 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/pitch/paparasse/">
-<link rel="canonical" href="https://ordomatics.com/pitch/paparasse/">
-<title>Paparasse</title>
-<a href="/pitch/paparasse/">Paparasse pitch deck</a>
+<title>Ordomatics · We build your app and run it</title>
+<meta name="description" content="Software built end to end and run on our own platform.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #17122B;
+  --accent: #5537C8;
+  --muted: #55506B;
+  --paper: #FAF9FD;
+  --band: #F0EDFA;
+  --line: #DDD8F0;
+  --soft: #DDD8F0;
+}
+
+section {
+  padding: 128px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+section.band { background: var(--band); }
+section.dark { background: var(--ink); color: #FAF9FD; }
+section.accent { background: var(--accent); color: #FAF9FD; }
+
+.eyebrow { font-size: 26px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 24px; }
+section.dark .eyebrow, section.accent .eyebrow { color: #C9BEF5; }
+
+h1 { font-size: 104px; line-height: 1.04; font-weight: 800; letter-spacing: -0.03em; margin: 0; }
+h2 { font-size: 64px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin: 0; max-width: 1500px; }
+h3 { font-size: 36px; line-height: 1.2; font-weight: 700; margin: 0 0 14px; }
+
+.lead { font-size: 36px; line-height: 1.4; color: var(--muted); margin: 32px 0 0; max-width: 1400px; }
+section.dark .lead, section.accent .lead { color: #DDD8F0; }
+.body { font-size: 28px; line-height: 1.45; color: var(--muted); margin: 0; }
+section.dark .body { color: #DDD8F0; }
+.small { font-size: 24px; line-height: 1.4; color: var(--muted); margin: 0; }
+
+.spacer { flex: 1; }
+
+/* cover */
+.cover-mark { display: flex; align-items: center; gap: 20px; font-size: 34px; font-weight: 800; letter-spacing: -0.01em; }
+.cover-mark .dot { width: 44px; height: 44px; border-radius: 10px; background: #FAF9FD; }
+.cover-for { font-size: 30px; color: #DDD8F0; margin: 0; }
+
+/* cards */
+.cards { display: grid; gap: 28px; margin-top: 56px; }
+.cards.two { grid-template-columns: 1fr 1fr; }
+.cards.three { grid-template-columns: 1fr 1fr 1fr; }
+.cards.four { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.card { background: #FFFFFF; border: 2px solid var(--line); border-radius: 24px; padding: 40px; }
+section.band .card { background: #FFFFFF; }
+.card .num { width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: #FAF9FD; font-size: 30px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 28px; }
+.card .level { font-size: 24px; font-weight: 700; color: var(--accent); margin: 0 0 10px; }
+.card .body { font-size: 26px; }
+
+/* table */
+table { width: 100%; border-collapse: collapse; margin-top: 48px; font-size: 26px; }
+th { text-align: left; font-weight: 700; color: var(--accent); padding: 18px 24px; background: var(--band); border-bottom: 2px solid var(--line); }
+td { padding: 20px 24px; border-bottom: 2px solid var(--line); color: var(--muted); vertical-align: top; line-height: 1.35; }
+td.part { color: var(--ink); font-weight: 700; }
+
+/* list with ticks */
+.ticks { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 22px; }
+.ticks li { font-size: 30px; line-height: 1.35; color: var(--muted); padding-left: 52px; position: relative; }
+.ticks li::before { content: ""; position: absolute; left: 0; top: 10px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); }
+section.dark .ticks li { color: #DDD8F0; }
+
+/* two columns */
+.cols { display: flex; gap: 80px; margin-top: 56px; align-items: flex-start; }
+.cols > div { flex: 1; }
+
+/* steps */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 64px; }
+.step { border-top: 6px solid var(--accent); padding-top: 28px; }
+.step .n { font-size: 64px; font-weight: 800; color: var(--accent); margin: 0 0 12px; }
+
+/* big statement */
+.statement { font-size: 72px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; margin: 0; max-width: 1560px; }
+
+/* contact */
+.contact-row { display: flex; gap: 72px; margin-top: 64px; }
+.contact-row .label { font-size: 24px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C9BEF5; margin: 0 0 10px; }
+.contact-row .value { font-size: 36px; font-weight: 700; margin: 0; }
+
+/* motion */
+.rise { animation: rise 0.6s ease-out both; }
+.rise.d1 { animation-delay: 0.12s; }
+.rise.d2 { animation-delay: 0.24s; }
+.rise.d3 { animation-delay: 0.36s; }
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #2A2440; }
+p, h1, h2, h3 { margin-top: 0; }
+a { color: inherit; text-decoration: none; }
+.flow { display: flex; gap: 20px; margin-top: 72px; }
+.flow span { flex: 1; text-align: center; border: 2px solid #C9BEF5; border-radius: 16px; padding: 30px 12px; font-size: 32px; font-weight: 700; }
+.card .body { font-size: 28px; }
+.go { margin: 28px 0 0; font-size: 28px; font-weight: 700; color: var(--accent); }
+.cover-mark .dot { display: block; }
+.frame { width: min(1280px, 100% - 24px); aspect-ratio: 16 / 9; margin: 12px auto; overflow: hidden; border-radius: 12px; position: relative; }
+.frame > section { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; transform-origin: 0 0; transform: scale(var(--k, 0.5)); }
+@page { size: 1920px 1080px; margin: 0; }
+@media print {
+  html, body { background: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .frame { width: 1920px; height: 1080px; margin: 0; border-radius: 0; break-after: page; }
+  .frame > section { transform: none; }
+}
+</style>
+</head>
+<body>
+<div class="frame"><section class="dark">
+<div class="cover-mark"><span class="dot"></span><span>Ordomatics</span></div><div class="spacer"></div><p class="eyebrow">Company presentation</p><h1>We build your app,<br>and we run it.</h1><p class="lead">Websites, APIs, automation and AI on Odoo, from your first need to the live system and its upkeep.</p><div class="spacer"></div><p class="cover-for">Dakar · French and English · <a href="/pitch/fr/">Français</a></p>
+</section></div>
+<div class="frame"><section class="">
+<p class="eyebrow">The problem</p><h2>One app usually means several suppliers, and nobody owns the whole thing.</h2><div class="cards three"><div class="card"><h3>A developer</h3><p class="body">Writes the code, then moves on to the next client.</p></div><div class="card"><h3>A host</h3><p class="body">Sells a server, and leaves you to run it.</p></div><div class="card"><h3>You</h3><p class="body">Coordinate both, pay both, and chase the problem between them.</p></div></div>
+</section></div>
+<div class="frame"><section class="accent">
+<p class="eyebrow">Our answer</p><p class="statement">One team, one platform, one invoice.</p><div class="flow"><span>Understand</span><span>Design</span><span>Build</span><span>Deploy</span><span>Maintain</span></div><p class="lead">We take the whole chain, so the people who build your app are the people who run it.</p>
+</section></div>
+<div class="frame"><section class="">
+<p class="eyebrow">What we build</p><h2>Applications that work the way your business does</h2><div class="cards two"><div class="card"><h3>Websites and business apps</h3><p class="body">An Odoo back office: catalogue, orders, invoicing, customers, documents.</p></div><div class="card"><h3>APIs and integrations</h3><p class="body">FastAPI on Odoo: payments, email, sign-in, accounting, partner systems.</p></div><div class="card"><h3>WhatsApp</h3><p class="body">Customers ask and order on WhatsApp, and it lands in your back office.</p></div><div class="card"><h3>AI on your data</h3><p class="body">Assistants, a document copilot, search across files and scans.</p></div></div>
+</section></div>
+<div class="frame"><section class="band">
+<p class="eyebrow">The platform</p><h2>Everything runs on Ordomatics, which we built and operate</h2><div class="cols"><div><ul class="ticks"><li>Test and production environments</li><li>Releases straight from Git</li><li>Your own domain and HTTPS</li></ul></div><div><ul class="ticks"><li>Nightly backups</li><li>An app that is not needed can sleep and cost less</li><li>Your code and your data stay yours</li></ul></div></div>
+</section></div>
+<div class="frame"><section class="">
+<p class="eyebrow">Ways to work with us</p><h2>Take it ready-made, build on it, or have us build it</h2><div class="cards three"><div class="card"><h3>Business</h3><p class="body">A company space on our document app: your own database, unlimited users, an AI copilot.</p></div><div class="card"><h3>Developer</h3><p class="body">Your Odoo modules from your Git repository, released and run for you.</p></div><div class="card"><h3>Custom</h3><p class="body">On your own cluster or database server, set up with our team.</p></div></div>
+</section></div>
+<div class="frame"><section class="band">
+<p class="eyebrow">Live today</p><h2>See it working</h2><div class="cards three"><div class="card"><h3>Paparasse</h3><p class="body">Our public AI office suite: documents, spreadsheets, presentations and canvas.</p><p class="go"><a href="https://paparasse.com">paparasse.com</a></p></div><div class="card"><h3>WhatsApp assistant</h3><p class="body">Send it a message and see how it answers.</p><p class="go"><a href="https://wa.me/221773649575">+221 77 364 95 75</a></p></div><div class="card"><h3>Training</h3><p class="body">AI applied to Odoo ERP, a four-part program for schools and teams.</p><p class="go"><a href="/course/">ordomatics.com/course</a></p></div></div>
+</section></div>
+<div class="frame"><section class="dark">
+<p class="eyebrow">Next step</p><p class="statement">Tell us what you want to build.</p><p class="lead">We answer within a working day.</p><div class="spacer"></div><div class="contact-row"><div><p class="label">Website</p><p class="value"><a href="/">ordomatics.com</a></p></div><div><p class="label">Email</p><p class="value"><a href="mailto:salam@ordomatics.com">salam@ordomatics.com</a></p></div><div><p class="label">WhatsApp</p><p class="value"><a href="https://wa.me/221778577500">+221 77 857 75 00</a></p></div></div>
+</section></div>
+<script>
+const fit = () => document.querySelectorAll('.frame').forEach(f => f.style.setProperty('--k', f.clientWidth / 1920));
+addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>
