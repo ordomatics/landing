@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ordomatics · A proposal to Linode (Akamai Cloud)</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #FAF9FD; color: #17122B; font: 400 18px/1.6 "DM Sans", system-ui, sans-serif; }
+main, header .in { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+header { background: #17122B; color: #FAF9FD; padding: 56px 0 64px; }
+.eyebrow { font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5537C8; margin: 56px 0 8px; }
+header .eyebrow { color: #C9BEF5; margin-top: 0; }
+h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.15; margin: 0 0 20px; }
+h2 { font-size: clamp(24px, 4vw, 30px); line-height: 1.25; margin: 0 0 16px; }
+p { margin: 0 0 16px; }
+a { color: #5537C8; }
+header a { color: #C9BEF5; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 20px 0; }
+.card { background: #fff; border: 1px solid #DDD8F0; border-radius: 14px; padding: 22px; }
+.big { font-size: 34px; font-weight: 800; display: block; line-height: 1.2; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #DDD8F0; }
+th { background: #F0EDFA; color: #5537C8; }
+.ask { background: #5537C8; color: #fff; border-radius: 16px; padding: 32px; margin-top: 20px; }
+.ask p:last-child { margin: 0; }
+.small { font-size: 14px; color: #55506B; }
+footer { margin: 56px 0 72px; border-top: 1px solid #DDD8F0; padding-top: 24px; }
+</style>
+</head>
+<body>
+<header><div class="in">
+<p class="eyebrow">A proposal to Linode (Akamai Cloud)</p>
+<h1>$100 a month in credit, to sell more of your nodes</h1>
+<p>Ordomatics is a platform that runs Odoo business applications. Every client app that is awake runs on Linode nodes, paid for by that client’s prepaid balance.</p>
+</div></header>
+<main>
+<p class="eyebrow">Since my last message</p>
+<h2>The fixed cost is now $93 a month, down from more than $200</h2>
+<div class="cards">
+<div class="card"><span class="big">1 × 8 GB</span>The platform cluster, which runs the whole service.</div>
+<div class="card"><span class="big">1 × 4 GB</span>The clients’ cluster: a pool that grows and shrinks with use.</div>
+<div class="card"><span class="big">$93</span>a month for that base, which we pay ourselves.</div>
+</div>
+
+<p class="eyebrow">How it works</p>
+<h2>Nodes follow paying use, hour by hour</h2>
+<p>The two base nodes run the platform and have little room left. As clients’ apps grow, and during operations such as upgrades, the pool adds nodes, at most one 4 GB per app. A client gets a first hour free, then pays by the hour from a prepaid balance. If they stop paying, or close for the night, the app sleeps and the pool removes the node it no longer needs before its next paid hour.</p>
+<p>So each trial costs about one node-hour, <b>$0.036</b>. You already offer new accounts $100 of credit over 60 days; here the same kind of investment goes into a platform that turns trials into paid hours.</p>
+
+<p class="eyebrow">What it is worth to you</p>
+<h2>About 11 typical clients generate more than $100 a month in new node usage</h2>
+<div class="scroll"><table>
+<tr><th>One client, open</th><th>4 GB node-hours a month</th><th>Linode usage a month</th></tr>
+<tr><td>Office, 8 h, Monday to Friday</td><td>174</td><td>$6.30</td></tr>
+<tr><td>Shop, 10 h, Monday to Saturday</td><td>261</td><td>$9.40</td></tr>
+<tr><td>Restaurant, 12 h, every day</td><td>365</td><td>$13.10</td></tr>
+<tr><td>Always on</td><td>730</td><td>$24.00</td></tr>
+</table></div>
+<p><b>Our goal for 2027 is at least 50 client apps:</b> up to $480 a month of usage on your nodes, for $100 of credit.</p>
+<div class="scroll"><table>
+<tr><th>Typical clients</th><th>Added usage a month, up to</th></tr>
+<tr><td>11</td><td>$105</td></tr>
+<tr><td><b>50, our minimum goal for 2027</b></td><td><b>$480</b></td></tr>
+<tr><td>100</td><td>$960</td></tr>
+</table></div>
+<p class="small">Estimates, not results: we are starting to sell now. A typical client is the average of the office, shop and restaurant rows. They assume one 4 GB node per client at $0.036 an hour; when apps share a node, usage is lower.</p>
+
+<p class="eyebrow">Why clients will come</p>
+<p>Small businesses pay only for the hours they are open, in their own currency, with no per-user licence. We also teach the platform in schools, so students deploy their own apps and then their clients’. Prices are public at <a href="https://ordomatics.com/services/">ordomatics.com/services</a>.</p>
+
+<p class="eyebrow">The request</p>
+<div class="ask">
+<h2>$100 a month in Linode credit</h2>
+<p><b>$93</b> keeps the platform up, so we can offer and advertise hosting that runs on your nodes.</p>
+<p><b>$7</b> pays for about 190 hours of 4 GB nodes a month: <b>150</b> for free first hours, about 5 trials a day, and <b>40</b> for operations such as app upgrades. Clients start paying from the next hour.</p>
+<p><b>Anything above $100 we pay you.</b> A bill that goes over means clients are subscribed and paying, and that is what we pass on.</p>
+<p>Your return is more client apps, and so more paid nodes. We are glad to review it together every six months, against the usage we bring you.</p>
+</div>
+
+<footer>
+<p><b>Moctar</b>, founder, Ordomatics<br>
+<a href="mailto:salam@ordomatics.com">salam@ordomatics.com</a> · <a href="https://ordomatics.com">ordomatics.com</a></p>
+</footer>
+</main>
+</body>
+</html>
