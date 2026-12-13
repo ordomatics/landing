@@ -1,0 +1,111 @@
+---
+import Base from "../../layouts/Base.astro";
+import Closing from "../../components/Closing.astro";
+import { course } from "../../i18n/course";
+import { langPaths, url, type Lang } from "../../i18n/site";
+
+export function getStaticPaths() {
+    return langPaths();
+}
+const { lang } = Astro.props as { lang: Lang };
+const k = course[lang];
+const shareUrl = "https://ordomatics.com" + url(lang, "course");
+---
+<Base lang={lang} page="course" title={k.title} description={k.description}>
+    <section class="wrap page-head">
+        <div class="eyebrow">{k.eyebrow}</div>
+        <h1>{k.h1}</h1>
+        <p class="lead">{k.lead}</p>
+        <div class="btn-row no-print" style="margin-top:28px">
+            <a class="btn btn-primary" href={url(lang, "contact")}>{k.contact}</a>
+            <button type="button" class="btn btn-ghost" onclick="window.print()">{k.print}</button>
+        </div>
+        <div class="facts">
+            {k.facts.map((f) => (
+                <div class="fact">
+                    <div class="price">{f.big}</div>
+                    <p class="muted">{f.text}</p>
+                </div>
+            ))}
+        </div>
+    </section>
+
+    <div class="band">
+        <section class="wrap section">
+            <h2>{k.whoTitle}</h2>
+            <div class="grid">
+                {k.who.map((w) => (
+                    <div class="card plain">
+                        <h3>{w.title}</h3>
+                        <p>{w.text}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+    </div>
+
+    <section class="wrap section">
+        <h2>{k.pathTitle}</h2>
+        <p class="section-lead">{k.pathLead}</p>
+        <ol class="path">
+            {k.parts.map((p) => (
+                <li><a href={`#part-${p.num}`}><span class="num">{p.num}</span><span>{p.title}</span></a></li>
+            ))}
+        </ol>
+
+        {k.parts.map((p) => (
+            <article class="part" id={`part-${p.num}`}>
+                <header class="part-head">
+                    <span class="part-num">{p.num}</span>
+                    <div>
+                        <span class="badge">{p.level}</span>
+                        <h3>{p.title}</h3>
+                        <p class="muted"><strong>{k.audienceLabel}</strong> {p.audience}</p>
+                    </div>
+                </header>
+                <p class="part-lead">{p.lead}</p>
+                <div class="part-body">
+                    <div>
+                        <div class="eyebrow">{k.outcomesLabel}</div>
+                        <ul class="ticks">{p.outcomes.map((o) => <li>{o}</li>)}</ul>
+                    </div>
+                    <div>
+                        <div class="eyebrow">{k.lessonsLabel}</div>
+                        <ol class="lessons">{p.lessons.map((l, i) => <li><span>{p.num}.{i + 1}</span>{l}</li>)}</ol>
+                    </div>
+                </div>
+                <div class="role-chips"><span class="muted" style="font-size:14px">{k.toolsLabel}</span>{p.tools.map((t) => <span class="badge">{t}</span>)}</div>
+            </article>
+        ))}
+    </section>
+
+    <div class="band">
+        <section class="wrap section">
+            <h2>{k.schoolsTitle}</h2>
+            <p class="section-lead">{k.schoolsLead}</p>
+            <div class="grid">
+                {k.schools.map((s) => (
+                    <div class="card plain">
+                        <h3>{s.title}</h3>
+                        <p>{s.text}</p>
+                    </div>
+                ))}
+            </div>
+            <h3 style="margin-top:48px">{k.prereqTitle}</h3>
+            <ul class="ticks" style="margin-top:16px">{k.prereq.map((r) => <li>{r}</li>)}</ul>
+
+            <div class="share no-print" data-url={shareUrl} data-text={k.shareText}>
+                <button type="button" class="btn btn-sm btn-ghost share-native" hidden>{k.share}</button>
+                <a class="btn btn-sm btn-primary share-wa" target="_blank" rel="noopener">WhatsApp</a>
+                <a class="btn btn-sm btn-ghost share-li" target="_blank" rel="noopener">LinkedIn</a>
+                <button type="button" class="btn btn-sm btn-ghost share-copy" data-copied={k.shareCopied}>{k.shareCopy}</button>
+            </div>
+        </section>
+    </div>
+
+    <div class="no-print"><Closing lang={lang} title={k.closingTitle} text={k.closingText} /></div>
+
+    <script>
+        import "../../components/ShareBar.client.ts";
+    </script>
+</Base>

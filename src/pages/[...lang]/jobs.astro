@@ -17,7 +17,7 @@ const site = "https://ordomatics.com";
     </section>
 
     {j.sales.map((role, i) => {
-        const anchor = `commerciaux-${role.slug === "business" ? "affaires" : "terrain"}`;
+        const anchor = ({ business: "commerciaux-affaires", field: "commerciaux-terrain", trainer: "formateurs" } as Record<string, string>)[role.slug];
         const shareUrl = site + url(lang, "jobs", `#${anchor}`);
         return (
         <div class:list={[{ band: i % 2 === 0 }]}>
@@ -37,24 +37,26 @@ const site = "https://ordomatics.com";
                             </>
                         )}
                     </div>
-                    <div>
-                        <video controls preload="metadata" playsinline poster={role.video.poster} src={role.video.src}></video>
-                        <p class="muted" style="margin-top:10px;font-size:14px">{role.video.caption}</p>
-                    </div>
+                    {"video" in role && role.video && (
+                        <div>
+                            <video controls preload="metadata" playsinline poster={role.video.poster} src={role.video.src}></video>
+                            <p class="muted" style="margin-top:10px;font-size:14px">{role.video.caption}</p>
+                        </div>
+                    )}
                 </div>
 
                 <h3 style="margin-top:48px">{role.missionTitle}</h3>
                 <ul class="ticks">{role.mission.map((m) => <li>{m}</li>)}</ul>
 
                 <h3 style="margin-top:40px">{role.payTitle}</h3>
-                <div class="grid">
+                {"pay" in role && role.pay && <div class="grid">
                     {role.pay.map((p) => (
                         <div class="card plain">
                             <div class="price">{p.big}</div>
                             <p>{p.text}</p>
                         </div>
                     ))}
-                </div>
+                </div>}
                 <p class="note">{role.payNote}</p>
 
                 <h3 style="margin-top:40px">{role.profileTitle}</h3>
@@ -62,8 +64,8 @@ const site = "https://ordomatics.com";
 
                 <div class="card" style="margin-top:40px;background:var(--ink);border-color:var(--ink)">
                     <p style="color:#ddd8f0">{role.applyText}</p>
-                    <form class="form" style="margin-top:20px" data-mailto={SMARTACUS_JOBS_EMAIL} data-subject={role.applySubject} data-endpoint={APPLY_ENDPOINT} data-sent={j.sent} data-failed={j.failed}>
-                        <input type="hidden" name="team" value="smartacus" />
+                    <form class="form" style="margin-top:20px" data-mailto={role.slug === "trainer" ? EMAIL : SMARTACUS_JOBS_EMAIL} data-subject={role.applySubject} data-endpoint={APPLY_ENDPOINT} data-sent={j.sent} data-failed={j.failed}>
+                        {role.slug !== "trainer" && <input type="hidden" name="team" value="smartacus" />}
                         <input type="hidden" name="interest" value={role.applySubject} data-label={j.interest} />
                         <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
                         <div class="row">
