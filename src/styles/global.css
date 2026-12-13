@@ -214,6 +214,7 @@ textarea.field { resize: vertical; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .site-footer a:hover { color: var(--accent); }
 
+.addon-title { margin-top: 12px; }
 /* course page */
 .facts { display: grid; gap: 16px; margin-top: 44px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
 .fact { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; }
