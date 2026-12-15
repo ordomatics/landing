@@ -59,7 +59,8 @@ export const en = {
         h1: "Choose how you run Odoo. Pay only for what you use.",
         lead: "A ready company space on our document app, your own Odoo app by the hour, or our orchestration on your own servers. No per-user licence and no annual commitment.",
         tiers: [
-            { label: "Business", title: "Your company space", text: "GED, our document app, with your company's own database. Nothing to run: pay by the hour.", price: "20 FCFA", unit: " / hour",
+            { label: "Business", title: "Your company space", text: "GED, our document app, with your company's own database. Nothing to run: pay by the hour.", price: "60 FCFA", unit: " / hour",
+              note: "While its app is awake. 20 FCFA an hour while it sleeps.",
               features: ["Documents, spreadsheets, slides and scans, with an AI copilot on your own AI key", "WhatsApp, calls and SMS", "Unlimited users; you are its administrator", "Your own database: 60 GB included, then 0.35 FCFA per extra GB an hour", "A prepaid balance, topped up by Wave or card: at zero it pauses, and wakes when you top up", "Updates reach you automatically", "The first hour is free"],
               button: "Create your company space", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "By the hour", title: "Your own Odoo app", text: "Your own Odoo app on our servers. Configure it, or build your own modules.", price: "60 FCFA", unit: " / hour", featured: true,
