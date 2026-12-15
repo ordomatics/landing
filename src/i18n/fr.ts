@@ -61,7 +61,8 @@ export const fr: Content = {
         h1: "Choisissez comment utiliser Odoo. Ne payez que ce que vous utilisez.",
         lead: "Un espace entreprise prêt à l’emploi sur notre application de documents, votre propre application Odoo à l’heure, ou notre orchestration sur vos propres serveurs. Pas de licence par utilisateur, pas d’engagement annuel.",
         tiers: [
-            { label: "Business", title: "Votre espace entreprise", text: "GED, notre application de documents, avec la base de données de votre entreprise. Rien à gérer : payez à l’heure.", price: "20 FCFA", unit: " / heure",
+            { label: "Business", title: "Votre espace entreprise", text: "GED, notre application de documents, avec la base de données de votre entreprise. Rien à gérer : payez à l’heure.", price: "60 FCFA", unit: " / heure",
+              note: "Quand son application est éveillée. 20 FCFA l’heure quand elle dort.",
               features: ["Documents, tableurs, présentations et scans, avec un copilote IA sur votre propre clé IA", "WhatsApp, appels et SMS", "Utilisateurs illimités ; vous en êtes l’administrateur", "Votre propre base : 60 Go inclus, puis 0,35 FCFA par Go supplémentaire et par heure", "Un solde prépayé, rechargé par Wave ou par carte : à zéro l’espace se met en pause, et se réveille quand vous rechargez", "Les mises à jour vous parviennent automatiquement", "La première heure est offerte"],
               button: "Créer votre espace", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "À l’heure", title: "Votre propre application Odoo", text: "Votre propre application Odoo sur nos serveurs. Configurez-la, ou développez vos propres modules.", price: "60 FCFA", unit: " / heure", featured: true,
