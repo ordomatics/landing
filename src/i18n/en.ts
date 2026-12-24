@@ -21,7 +21,7 @@ export const en = {
         pillarsTitle: "One platform, from your first commit to your clients’ live databases.",
         pillars: [
             { icon: "git", title: "Released from Git", text: "Push to dev, try it on a test copy of your real data, then release. Production runs the exact image you tested." },
-            { icon: "db", title: "Real Odoo, your clients’ own data", text: "Genuine Odoo 18, with each client in its own database and at its own address. Upgrades are run for you." },
+            { icon: "db", title: "Real Odoo, your clients’ own data", text: "Genuine Odoo 18, 19 or 20, with each client in its own database and at its own address. Upgrades are run for you." },
             { icon: "shield", title: "Yours, wherever it runs", text: "On our cloud, or on your own infrastructure with the Partner plan." },
         ],
         servicesTitle: "Three ways to work with us.",
@@ -61,7 +61,7 @@ export const en = {
         tiers: [
             { label: "Business", title: "Your company space", text: "GED, our document app, with your company's own database. Nothing to run: pay by the hour.", price: "60 FCFA", unit: " / hour",
               note: "While its app is awake. 20 FCFA an hour while it sleeps.",
-              features: ["Documents, spreadsheets, slides and scans, with an AI copilot on your own AI key", "WhatsApp, calls and SMS", "Unlimited users; you are its administrator", "Your own database: 60 GB included, then 0.35 FCFA per extra GB an hour", "A prepaid balance, topped up by Wave or card: at zero it pauses, and wakes when you top up", "Updates reach you automatically", "The first hour is free"],
+              features: ["Documents, spreadsheets, slides and scans, with an AI copilot paid from the space’s own AI credits: 100 to start, then 1 FCFA each", "WhatsApp, calls and SMS", "Unlimited users; you are its administrator", "Your own database: 60 GB included, then 0.35 FCFA per extra GB an hour", "A prepaid balance, topped up by Wave or card: at zero it pauses, and wakes when you top up", "Updates reach you automatically", "The first hour is free"],
               button: "Create your company space", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "By the hour", title: "Your own Odoo app", text: "Your own Odoo app on our servers. Configure it, or build your own modules.", price: "60 FCFA", unit: " / hour", featured: true,
               note: "While it works. 20 FCFA an hour while it sleeps, and the first hour is free.",
@@ -97,7 +97,7 @@ export const en = {
             ],
             points: [
                 { title: "Users are free", text: "Add your whole team: the price stays the same." },
-                { title: "Never more than 480 FCFA asleep", text: "Closed for days? If your balance runs out while it sleeps, it never owes more than 480 FCFA." },
+                { title: "Never more than 480 FCFA asleep", text: "Closed for days? If your balance runs out while it sleeps, it never owes more than 480 FCFA (a company space using more than its 60 GB owes a little more)." },
                 { title: "Grows only if you allow it", text: "On a busy day it can add servers up to the pace you choose: +40 FCFA an hour, only for those hours." },
                 { title: "The first hour is free", text: "Try it with your own data before you top up." },
             ],
@@ -128,7 +128,7 @@ export const en = {
         compareNote: "Odoo.sh details as read on 8 December 2026 from its public pricing page and documentation.",
         faqTitle: "Questions",
         faq: [
-            { q: "Is this real Odoo?", a: "Yes, Odoo 18, with your own modules on top." },
+            { q: "Is this real Odoo?", a: "Yes, Odoo 18, 19 or 20, your choice, with your own modules on top." },
             { q: "Can I try a change without risking my live data?", a: "Yes. A test environment holds a copy of every database, with mail, scheduled actions and payments switched off." },
             { q: "Do I need a long commitment?", a: "No annual commitment and no per-user licence." },
             { q: "How do I pay?", a: "By Wave or card. Top up your balance, or pay when you wake your app." },
@@ -208,7 +208,7 @@ export const en = {
                 pitch: "A company space by Ordomatics gives a business its own document system with AI, built in Senegal. A paper document photographed on a phone becomes an editable document — the AI drafts and corrects it, and the result shares as Word, PDF or over WhatsApp.",
                 pitchListTitle: "Each client company gets its own private space, including:",
                 pitchList: [
-                    "its own database and its own AI keys;",
+                    "its own database and its own AI credits;",
                     "document management (GED) to file and find every document;",
                     "unlimited users, and a WhatsApp assistant on its own number.",
                 ],
