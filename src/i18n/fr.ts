@@ -23,7 +23,7 @@ export const fr: Content = {
         pillarsTitle: "Une plateforme, de votre premier commit jusqu’aux bases de données en production de vos clients.",
         pillars: [
             { icon: "git", title: "Déployé depuis Git", text: "Poussez sur dev, essayez sur une copie de test de vos vraies données, puis publiez. La production exécute exactement l’image que vous avez testée." },
-            { icon: "db", title: "Du vrai Odoo, les données de chaque client à part", text: "Odoo 18 authentique, chaque client avec sa propre base et sa propre adresse. Les mises à jour sont faites pour vous." },
+            { icon: "db", title: "Du vrai Odoo, les données de chaque client à part", text: "Odoo 18, 19 ou 20 authentique, chaque client avec sa propre base et sa propre adresse. Les mises à jour sont faites pour vous." },
             { icon: "shield", title: "À vous, où que ça tourne", text: "Sur notre cloud, ou sur votre propre infrastructure avec l’offre Partner." },
         ],
         servicesTitle: "Trois façons de travailler avec nous.",
@@ -63,7 +63,7 @@ export const fr: Content = {
         tiers: [
             { label: "Business", title: "Votre espace entreprise", text: "GED, notre application de documents, avec la base de données de votre entreprise. Rien à gérer : payez à l’heure.", price: "60 FCFA", unit: " / heure",
               note: "Quand son application est éveillée. 20 FCFA l’heure quand elle dort.",
-              features: ["Documents, tableurs, présentations et scans, avec un copilote IA sur votre propre clé IA", "WhatsApp, appels et SMS", "Utilisateurs illimités ; vous en êtes l’administrateur", "Votre propre base : 60 Go inclus, puis 0,35 FCFA par Go supplémentaire et par heure", "Un solde prépayé, rechargé par Wave ou par carte : à zéro l’espace se met en pause, et se réveille quand vous rechargez", "Les mises à jour vous parviennent automatiquement", "La première heure est offerte"],
+              features: ["Documents, tableurs, présentations et scans, avec un copilote IA payé sur les crédits IA de l’espace : 100 pour commencer, puis 1 FCFA chacun", "WhatsApp, appels et SMS", "Utilisateurs illimités ; vous en êtes l’administrateur", "Votre propre base : 60 Go inclus, puis 0,35 FCFA par Go supplémentaire et par heure", "Un solde prépayé, rechargé par Wave ou par carte : à zéro l’espace se met en pause, et se réveille quand vous rechargez", "Les mises à jour vous parviennent automatiquement", "La première heure est offerte"],
               button: "Créer votre espace", href: "https://odoo.ordomatics.com/start?offer=business&app=ged" },
             { label: "Developer", badge: "À l’heure", title: "Votre propre application Odoo", text: "Votre propre application Odoo sur nos serveurs. Configurez-la, ou développez vos propres modules.", price: "60 FCFA", unit: " / heure", featured: true,
               note: "Quand elle travaille. 20 FCFA l’heure quand elle dort, et la première heure est offerte.",
@@ -99,7 +99,7 @@ export const fr: Content = {
             ],
             points: [
                 { title: "Utilisateurs gratuits", text: "Ajoutez toute votre équipe : le prix ne change pas." },
-                { title: "Jamais plus de 480 FCFA en veille", text: "Fermé plusieurs jours ? Si votre solde s’épuise pendant la veille, elle ne doit jamais plus de 480 FCFA." },
+                { title: "Jamais plus de 480 FCFA en veille", text: "Fermé plusieurs jours ? Si votre solde s’épuise pendant la veille, elle ne doit jamais plus de 480 FCFA (un peu plus pour un espace entreprise au-delà de ses 60 Go)." },
                 { title: "Grandit seulement si vous l’autorisez", text: "Un jour chargé, elle peut ajouter des serveurs jusqu’au rythme choisi : +40 FCFA l’heure, seulement pour ces heures." },
                 { title: "La première heure est offerte", text: "Essayez avec vos propres données avant de recharger." },
             ],
@@ -130,7 +130,7 @@ export const fr: Content = {
         compareNote: "Informations sur Odoo.sh relevées le 8 décembre 2026 sur sa page de tarifs publique et sa documentation.",
         faqTitle: "Questions",
         faq: [
-            { q: "Est-ce du vrai Odoo ?", a: "Oui, Odoo 18, avec vos propres modules par-dessus." },
+            { q: "Est-ce du vrai Odoo ?", a: "Oui, Odoo 18, 19 ou 20 au choix, avec vos propres modules par-dessus." },
             { q: "Puis-je essayer un changement sans risquer mes données en production ?", a: "Oui. Un environnement de test contient une copie de chaque base, avec courriels, actions planifiées et paiements désactivés." },
             { q: "Faut-il s’engager longtemps ?", a: "Pas d’engagement annuel et pas de licence par utilisateur." },
             { q: "Comment payer ?", a: "Par Wave ou par carte. Rechargez votre solde, ou payez au réveil de votre application." },
